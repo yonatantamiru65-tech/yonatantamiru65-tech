@@ -1,6 +1,6 @@
 <!-- Header banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Yonatan%20Tamiru%20Asfaw&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Robotics%20%26%20Control%20Engineer%20%7C%20Modelling%20%C2%B7%20Simulation%20%C2%B7%20Control&descAlignY=58&descSize=17" alt="Yonatan Tamiru Asfaw banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Yonatan%20Tamiru%20Asfaw&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Robotics%20and%20Control%20Engineer%20-%20Modelling,%20Simulation,%20Control&descAlignY=58&descSize=17" alt="Yonatan Tamiru Asfaw banner" />
 </p>
 
 <p align="center">
