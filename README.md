@@ -85,7 +85,7 @@ I'm a **robotics and control engineer** specialised in **physics-based modelling
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yonatantamiru65-tech&bg_color=0f2027&color=2C9FD9&line=2C9FD9&point=ffffff&area=true&hide_border=true" alt="Contribution graph" width="100%" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=yonatantamiru65-tech&bg_color=0f2027&color=2C9FD9&line=2C9FD9&point=ffffff&area=true&hide_border=true" alt="Contribution graph" width="100%" />
 </p>
 
 ---
